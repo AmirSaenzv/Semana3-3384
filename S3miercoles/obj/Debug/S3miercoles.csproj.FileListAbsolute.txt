@@ -1,0 +1,8 @@
+C:\Users\xiomi\source\repos\S3miercoles\S3miercoles\obj\Debug\S3miercoles.csproj.AssemblyReference.cache
+C:\Users\xiomi\source\repos\S3miercoles\S3miercoles\obj\Debug\S3miercoles.csproj.CoreCompileInputs.cache
+C:\Users\xiomi\source\repos\S3miercoles\S3miercoles\bin\Debug\S3miercoles.exe.config
+C:\Users\xiomi\source\repos\S3miercoles\S3miercoles\bin\Debug\S3miercoles.exe
+C:\Users\xiomi\source\repos\S3miercoles\S3miercoles\bin\Debug\S3miercoles.pdb
+C:\Users\xiomi\source\repos\S3miercoles\S3miercoles\obj\Debug\S3miercoles.exe
+C:\Users\xiomi\source\repos\S3miercoles\S3miercoles\obj\Debug\S3miercoles.pdb
+C:\Users\xiomi\source\repos\S3miercoles\S3miercoles\obj\Debug\S3miercoles.exe.config
